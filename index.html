@@ -3,12 +3,37 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Navegação home</title>
-    <link rel="stylesheet" href="./css/style.css">
+    <title>Navegação horizontal</title>
+    <style>
+        #menu ul{
+            list-style-type: none;
+            padding: 0;
+            width: 200px;
+        }
+
+#menu li a{
+            display: block;
+            padding: 0.5em 1.5em;
+            color: #000000;
+            text-decoration: none;
+            background: #f7b600 url("../img/seta.png") no-repeat 0.5em center;
+        }
+
+#menu li a:hover{
+            padding-left: 2.5em;
+            color: #ffffff;
+            text-decoration: none;
+            background: #f99200 url("../img/seta.png") no-repeat 1.5em center;
+        }
+
+#menu li a:active{
+            background-color: #885000;
+        }
+    </style>
 </head>
 <body id="home">
     
-    <h1>Navegação (home)</h1>
+    <h1>Menu navegação</h1>
 
     <div id="menu">
     <ul>
