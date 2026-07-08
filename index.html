@@ -5,30 +5,40 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Navegação horizontal</title>
     <style>
-        #menu ul{
-            list-style-type: none;
-            padding: 0;
-            width: 200px;
+
+#menu ul{
+    list-style-type: none;
+    padding: 0;
+    width: 720px;
+    background-color: #24252a;
+    padding: 0.5em;
         }
 
+#menu ul::after{
+    content: " ";
+    clear: both;
+    display: table;
+}
+
 #menu li a{
-            display: block;
-            padding: 0.5em 1.5em;
-            color: #000000;
-            text-decoration: none;
-            background: #f7b600 url("../img/seta.png") no-repeat 0.5em center;
+    display: block;
+    padding: 0.5em 1.5em;
+    color: #ffffff;
+    text-decoration: none;
+    float: left;
+    margin: 0 0.5em;
         }
 
 #menu li a:hover{
-            padding-left: 2.5em;
-            color: #ffffff;
-            text-decoration: none;
-            background: #f99200 url("../img/seta.png") no-repeat 1.5em center;
+    background-color: #0582ac;
+    border-radius: 1.2em;
         }
 
 #menu li a:active{
-            background-color: #885000;
+    background-color: #7a7a7a;
         }
+
+
     </style>
 </head>
 <body id="home">
@@ -38,10 +48,19 @@
     <div id="menu">
     <ul>
         <li class="selecionado"><a class="home" href="index.html">Home</a></li>
-        <li><a href="navegacao-produtos.html">Produtos</a></li>
-        <li><a href="navegacao-carrinho.html">Carrinho</a></li>
-        <li><a href="navegacao-contato.html">Contato</a></li>
+        <li><a href="#">Produtos</a></li>
+        <li><a href="#">Carrinho</a></li>
+        <li><a href="#">Contato</a></li>
     </ul>
+    </div>
+
+    <div>
+        <h1>Conteúdo</h1>
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime reiciendis eligendi 
+            sint repudiandae doloribus sequi debitis commodi, excepturi, 
+            voluptas voluptatum laudantium ut recusandae. Quaerat, sint fuga vero voluptate sed corrupti.
+        </p>
     </div>
 
 </body>
